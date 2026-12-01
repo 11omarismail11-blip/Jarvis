@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.log
+memory.json
+learned.json
+dictation.json
+macros.json
+contacts.json
+undo.json
+overlay-error.log

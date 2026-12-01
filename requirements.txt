@@ -1,0 +1,14 @@
+groq
+numpy
+sounddevice
+keyboard
+psutil
+python-dotenv
+edge-tts
+pygame
+pyttsx3
+onnxruntime
+openwakeword
+mss
+pillow
+pyperclip

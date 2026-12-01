@@ -1,0 +1,55 @@
+{
+  "name": "Jarvis",
+  "user_name": "",
+  "personality": "butler",
+  "hotkey": "ctrl+alt+space",
+  "wake_word": true,
+  "wake_threshold": 0.6,
+  "voice": "en-GB-RyanNeural",
+  "chat_model": "openai/gpt-oss-120b",
+  "stt_model": "whisper-large-v3-turbo",
+  "vision_model": "qwen/qwen3.8-27b",
+  "language": "en",
+  "vocabulary_hint": "Modrinth, Minecraft, Steam, Discord, Spotify",
+  "min_speech_volume": 350,
+  "end_of_speech_silence_seconds": 0.7,
+  "city": "Dubai",
+  "game_mode": "auto",
+  "close_when_gaming": [
+    "OneDrive.exe",
+    "ms-teams.exe",
+    "Teams.exe",
+    "Widgets.exe",
+    "PhoneExperienceHost.exe"
+  ],
+  "apps": {},
+  "contacts": {
+    "example name": "someone@example.com"
+  },
+  "websites": {
+    "youtube": "https://www.youtube.com",
+    "google": "https://www.google.com",
+    "gmail": "https://mail.google.com",
+    "chatgpt": "https://chatgpt.com",
+    "claude": "https://claude.ai",
+    "netflix": "https://www.netflix.com",
+    "twitch": "https://www.twitch.tv",
+    "reddit": "https://www.reddit.com",
+    "github": "https://github.com",
+    "modrinth website": "https://modrinth.com",
+    "curseforge": "https://www.curseforge.com/minecraft"
+  },
+  "close_process_names": {
+    "minecraft": [
+      "javaw.exe",
+      "minecraft.exe",
+      "minecraftlauncher.exe",
+      "minecraft.windows.exe"
+    ],
+    "modrinth": [
+      "modrinth app.exe",
+      "modrinthapp.exe",
+      "theseus.exe"
+    ]
+  }
+}
